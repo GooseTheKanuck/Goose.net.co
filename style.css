@@ -28,6 +28,7 @@ a {
   width: 50%;
 }
 
-.gallery {
-  width: 800px;
+img {
+  display: block;
+  width: 80%;
 }
