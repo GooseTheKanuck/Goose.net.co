@@ -9,6 +9,7 @@ body {
   color: white;
   font-family: 'Courier New', Courier, monospace;
   width:60vw;
+  align-content: center;
 }
 
 .rightHeader{
